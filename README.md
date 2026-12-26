@@ -17,7 +17,9 @@ Pra Windows 10 ou 11 de 64 bits. Não precisa instalar nada.
 
 ## Bom saber
 
-- Só lê arquivos de demo. Não mexe no jogo e não manda nada pra internet.
+- Do CS, só lê arquivos: suas demos, configs e o apelido do Steam. Não mexe no jogo e não envia nada seu pra internet.
+- Ao abrir, ele só pergunta a esta página se saiu versão nova. Dá pra desligar em Ajustes > Dados.
+- Saiu versão nova? Ele avisa, e você atualiza num clique. Suas partidas, treinos e ajustes ficam.
 - Tudo fica na pasta do app. Pra remover, apague a pasta.
 - É uma versão de teste e tem data pra vencer. A nova sai sempre neste link.
 
@@ -27,7 +29,9 @@ Pra Windows 10 ou 11 de 64 bits. Não precisa instalar nada.
 2. O que você não entendeu?
 3. Qual mouse e teclado você usa?
 
-Deu erro? Em Ajustes, use **Copiar dados pro relato** e me mande.
+O jeito mais fácil: **Dar feedback**, no rodapé do app ou em Ajustes > Sobre. É um formulário curto, sem conta.
+
+Deu erro? Em Ajustes > Sobre, use **Copiar relatório** e me mande.
 
 ---
 
