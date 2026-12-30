@@ -8,14 +8,14 @@ Pra Windows 10 ou 11 de 64 bits. Não precisa instalar nada.
 
 ## O que há de novo
 
-**0.0.10**, 30/12/2026. Já tem o app? Abra e clique em **Atualizar**.
+**0.0.11**, 30/12/2026. Já tem o app? Abra e clique em **Atualizar**.
 
-- **Buscar partidas, direto em Demos:** um clique acha suas últimas partidas do Steam, outro baixa. O progresso aparece ali mesmo.
-- **Lembrete:** se faz tempo que não entra partida nova, o app avisa.
-- **O que há de novo:** depois de atualizar, o app mostra o que mudou.
-- **Menos espaço no disco:** a demo que o app baixou é apagada depois de lida. A partida continua guardada, umas 30 vezes menor. Dá pra desligar em Ajustes > Dados.
+- **Overview nova:** sua fase em quatro números grandes, um filtro só pra tela toda e as partidas separadas por dia.
+- **Visual mais limpo:** cartões de vidro escuro, sem faixas no preto, e um rodapé com a sua última partida.
+- **8K do teclado:** o teste confirma os 8.000 Hz pelo ritmo de todos os toques, sem precisar bater teclas coladas.
+- **Médias completas:** Aim, Maps e Team somam todas as partidas lidas.
 
-Na versão anterior, a 0.0.9: o Major de Singapura em Demos > Campeonatos, com chaves, placares e 27 mapas pra assistir.
+Na versão anterior, a 0.0.10: **Buscar partidas** direto em Demos, e a demo que o app baixou sai do disco depois de lida.
 
 [Todas as versões](https://github.com/1pedr/kairos-lab-beta/releases)
 
